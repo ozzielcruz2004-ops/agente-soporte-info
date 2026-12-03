@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Agente de Soporte IA</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.8rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+    .back {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+    a {
+      color: var(--primary);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad</h1>
+    <p class="updated"><strong>Aplicación:</strong> Agente de Soporte IA · <strong>Última actualización:</strong> 3 de diciembre de 2026</p>
+
+    <h2>1. Datos a los que accede</h2>
+    <p>
+      La aplicación accede únicamente a la hoja de cálculo específica del proyecto escolar
+      (<em>Respuestas de Quejas (Base de Datos)</em>) dentro de Google Sheets. De esa hoja lee
+      únicamente el nombre y el comentario de cada respuesta registrada, y escribe en ella la
+      clasificación, el sentimiento y la marca de registro procesado.
+    </p>
+
+    <h2>2. Cómo usa los datos</h2>
+    <p>
+      El texto de cada comentario nuevo se envía a la API de <strong>Google Gemini</strong>
+      únicamente para analizar su categoría y sentimiento. Los resultados generados se guardan
+      exclusivamente en la hoja de cálculo original del proyecto.
+    </p>
+
+    <h2>3. Lo que no hace</h2>
+    <ul>
+      <li>No almacena datos personales ni respuestas en servidores externos propios.</li>
+      <li>No vende, alquila ni comparte datos con terceros (salvo el envío técnico del comentario a la API de Google Gemini para su análisis).</li>
+      <li>No utiliza la información con fines publicitarios ni de perfilado comercial.</li>
+      <li>No accede, lee ni modifica otros archivos de Google Drive ni información de otras cuentas.</li>
+    </ul>
+
+    <h2>4. Cómo revocar el acceso</h2>
+    <p>
+      El usuario propietario puede revocar los permisos otorgados a la aplicación en cualquier
+      momento desde la configuración de seguridad de su cuenta de Google en
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+    </p>
+
+    <h2>5. Uso de datos de Google (Google API Services User Data Policy)</h2>
+    <p>
+      El uso y la transferencia de información recibida de las APIs de Google por parte de
+      <strong>Agente de Soporte IA</strong> se apegan estrictamente a la
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      incluidos los requisitos de uso limitado (<em>Limited Use</em>).
+    </p>
+
+    <div class="back">
+      <a href="index.html">← Volver a la página principal</a>
+    </div>
+  </main>
+</body>
+</html>
